@@ -1,0 +1,16 @@
+/* Post menu and suggestions. Colors come from style.css. */
+.post-header-right { position: relative; cursor: pointer; }
+.post-header-right i { padding: 8px 12px; }
+.post-menu {
+    position: absolute; right: 0; top: 100%; z-index: 10;
+    background: var(--third-bg-color); border: 1px solid var(--mute);
+    border-radius: 10px; overflow: hidden; min-width: 130px;
+}
+.post-menu[hidden] { display: none; }
+.post-menu button {
+    display: block; width: 100%; padding: 10px; background: none;
+    border: none; color: white; text-align: left; cursor: pointer;
+}
+.post-menu button:hover { background: var(--main-color); }
+.suggest button { width: auto; min-width: 60px; padding: 5px 9px; }
+.suggest-empty { color: var(--second-mute); padding: 10px; }

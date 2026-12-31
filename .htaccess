@@ -1,0 +1,8 @@
+DirectoryIndex index.php
+Options -Indexes
+
+# Allow video uploads up to 35 MB
+<IfModule mod_php.c>
+    php_value upload_max_filesize 40M
+    php_value post_max_size 42M
+</IfModule>

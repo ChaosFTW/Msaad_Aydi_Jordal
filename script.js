@@ -21,151 +21,7 @@ postBox.addEventListener("input", () => {
 
 
 
-const postsData = [
-    {
-        id: 1,
-        userName: "Youssef nattoun",
-        userImg: "assests/nattoun.jpeg",
-        content: "Just launched my new project! Feeling excited",
-        likes: 42,
-        comments: [
-            { user: "Bob", text: "Congrats! Looks amazing!" },
-            { user: "Sara", text: "So proud of you!" }
-        ]
-    },
-    {
-        id: 2,
-        userName: "Wassel the Judge ",
-        userImg: "assests/wassel.jpeg",
-        content: "Allah yahdik ya Araujo ama dima Barca on top w inchalah el 9adem 5ir",
-        likes: 128,
-        comments: [
-            { user: "You", text: "Visca el Barca" }
-        ]
-    },
-    {
-        id: 3,
-        userName: "Mayara",
-        userImg: "https://veggiegardenseeds.com.au/cdn/shop/products/cosmos-fizzy-white-seeds.jpg?v=1742878353&width=1080",
-        content: "Be Happy",
-        likes: 416,
-        comments: []
-    },
-    {
-        id: 4,
-        userName: "Samsa",
-        userImg: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMTQubvxPgMHH404qfADD8irp3ukS-bmwF5w&s",
-        content: "w Kima 9al el 3athim si 7amdi el 3o9 :'L ensen lbhim howa l9ari'",
-        likes: 1416,
-        comments: []
-    },
-    {
-        id: 5,
-        userName: "Mo2nes Sel3a b7ar 🌿",
-        userImg: "assests/moe.png",
-        content: "Chkoun men nebel y7ot 9alb",
-        likes: 2,
-        comments: [
-            { user: "Wassel the Judge", text: "Mouch Ena" },
-
-        ]
-    },
-    {
-        id: 6,
-        userName: "Kol chy",
-        userImg: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_WP-bsGuwntPvDduT9Xk7c7YJd60g381bsQ&s",
-        content: "3acha el 9a2ed le 7or el watani ousema ben zittoun",
-        likes: 416,
-        comments: []
-    },
-    {
-        id: 7,
-        userName: "Zalabata 🦆",
-        userImg: "https://i.redd.it/ive-been-told-im-this-donald-duck-meme-when-im-woken-up-so-v0-qa0ego0hrjjc1.jpg?width=509&format=pjpg&auto=webp&s=be3e21e7505d0760aa79de955cb132b4ba213e3a",
-        content: "Batt sghir yetnazzah fel may ki sultan, w yenzel el cute level 100.",
-        likes: 16,
-        comments: []
-    },
-    {
-        id: 8,
-        userName: "Basmalah",
-        userImg: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0N2l3nRjb9Pt6DIXKyPdymvCN27i0z_UZDQ&s",
-        content: "el t9es el fatara hethy moch mte3 9raya mte3 rakcha fel dar weli m3aya y7ot like",
-        likes: 416,
-        shares : 12,
-        comments: []
-        
-    },
-    {
-        id: 9,
-        userName: "Bienco 🐱‍💻",
-        userImg: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5_n3cKRgSqfPFhO3P3PJs6lu9F6qdfB7xGA&s",
-        content: "Just Meow !😾",
-        likes: 416,
-        shares : 12,
-        comments: []
-
-    },
-    {
-        id: 10,
-        userName: "Red Melek",
-        userImg: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2B3O4znDL0o27Rb5uMXnf4ulGaP039VDx881JGTZ7H-3M0P5VPJscBe6TmFX7SDe3ZxWKeySl-THC6IRfx-JebHIGmLjUwaGj604fddBFuNokA9_b2X_oHY1xzk6C4hwnQw9_iHlfYB9_/s1600/photo.jpg",
-        content: "",
-        likes: 0,
-        shares : 1,
-        comments: []
-
-    },
-    {
-        id: 11,
-        userName: "Yessmine",
-        userImg: "https://lumenor.ai/cdn-cgi/imagedelivery/F5KOmplEz0rStV2qDKhYag/44b2a668-6dde-415e-4a4e-797ebefdc500/tn",
-        content: "tu connait que Le jaguar est le plus grand félin des Amériques et le troisième plus grand chat au monde (après le lion et le tigre).",
-        likes: 751,
-        shares : 89,
-        comments: []
-
-    },
-    {
-        id: 12,
-        userName: "El 9erch 🦈",
-        userImg: "assests/el 9erch.jpeg",
-        content: "M a7la el Mokasarat 🥜 m3a layli dawri abtal europa",
-        likes: 777,
-        shares : 77,
-        comments: [
-            { user: "Youssef Nattoun", text: "🙌🏿 السوال هل ستبقى المكسرات دائم متوفرة؟ " },
-            { user: "Aroujo 🐒", text: "1 2 3 Hala Madrid" },
-        ]
-
-    },
-    {
-        id: 13,
-        userName: "Bou7mid 🐬",
-        userImg: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNHJTuiX6UgXJmC3EmEYqy2brf6GeWTAwPRw&s",
-        content: "CA Bizertin fel div 12  raby yhadik ya el7idosi ama 9ila bech ne9leb CSS w #CSS",
-        likes: 140,
-        shares : 17,
-        comments: [
-            { user: "Youssef Nattoun", text: "🙌🏿 السوال هل ستبقى المكسرات دائم متوفرة؟ " },
-            { user: "Aroujo 🐒", text: "1 2 3 Hala Madrid" },
-        ]
-
-    },
-    {
-        id: 14,
-        userName: "Hedi bedi Kromb zebdi",
-        userImg: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAGfinGdyoDxNJmNocL3-LiX1X3iSGp2mapQ&s",
-        content: "test .",
-        likes: 69,
-        shares : 96,
-        comments: [
-            { user: "Youssef Nattoun", text: "🙌🏿 السوال هل ستبقى المكسرات دائم متوفرة؟ " },
-            { user: "Aroujo 🐒", text: "1 2 3 Hala Madrid" },
-        ]
-
-    },
-];
+const postsData = [];
 
 let allPosts = [...postsData]; 
 
@@ -174,6 +30,10 @@ const feed = document.getElementById('feed');
 
 function renderPosts(postsToShow = allPosts) {
     feed.innerHTML = '';
+
+    if (activeGenre !== 'All') {
+        postsToShow = postsToShow.filter(post => post.genre === activeGenre);
+    }
 
     if (postsToShow.length === 0) {
         feed.innerHTML = '<div class="no-results">No Jordals found</div>';
@@ -188,18 +48,22 @@ function renderPosts(postsToShow = allPosts) {
 
         const postEl = document.createElement('div');
         postEl.className = 'post';
+        postEl.jordalPost = post;
 
         postEl.innerHTML = `
             <div class="post-header">
                 <div class="post-header-left">
                     <img class="post-user-img" src="${post.userImg}" alt="${post.userName}">
                     <span class="post-user-name">${highlightText(post.userName, searchInput.value)}</span>
+                    ${post.genre ? `<span class="post-genre">${post.genre}</span>` : ''}
                 </div>
                 <div class="post-header-right">
                     <i class="fa-solid fa-ellipsis"></i>
                 </div>
             </div>
             <p class="post-content">${highlightText(post.content, searchInput.value)}</p>
+            ${mediaHTML(post.media, post.mediaType)}
+            ${pollHTML(post.poll)}
 
             <!-- Like + Comment + Share avec compteur -->
             <div class="post-actions">
@@ -292,6 +156,8 @@ function renderPosts(postsToShow = allPosts) {
             }
         });
 
+        bindPoll(postEl, post);
+
         feed.appendChild(postEl);
     });
 }
@@ -299,15 +165,208 @@ function renderPosts(postsToShow = allPosts) {
 
 
 
+// ---- Image, video and emoji buttons ----
+let selectedFile = null;   // { file, type, url }
+
+const filePreview = document.createElement('div');
+filePreview.className = 'file-preview';
+document.querySelector('.post-upper').after(filePreview);
+
+function mediaHTML(url, type) {
+    if (!url) return '';
+    return type === 'video'
+        ? `<video class="post-media" src="${url}" controls preload="metadata"></video>`
+        : `<img class="post-media" src="${url}" alt="post image">`;
+}
+
+function clearFile() {
+    selectedFile = null;
+    filePreview.innerHTML = '';
+}
+
+function setFile(file, type) {
+    const maxMB = type === 'video' ? 35 : 5;
+    if (file.size > maxMB * 1024 * 1024) {
+        showNotification(`The ${type} must be smaller than ${maxMB} MB`);
+        return;
+    }
+    selectedFile = { file, type, url: URL.createObjectURL(file) };
+    filePreview.innerHTML = mediaHTML(selectedFile.url, type) +
+        '<button type="button" class="remove-file" title="Remove"><i class="fas fa-xmark"></i></button>';
+    filePreview.querySelector('.remove-file').addEventListener('click', clearFile);
+}
+
+[
+    ['image', 'image/jpeg,image/png,image/gif,image/webp'],
+    ['video', 'video/mp4,video/webm']
+].forEach(([type, accept]) => {
+    const picker = document.createElement('input');
+    picker.type = 'file';
+    picker.accept = accept;
+    picker.id = type + '-picker';
+    picker.hidden = true;
+    document.querySelector('.create-p').appendChild(picker);
+
+    document.getElementById(type).closest('a').addEventListener('click', e => {
+        e.preventDefault();
+        picker.click();
+    });
+    picker.addEventListener('change', () => {
+        if (picker.files[0]) setFile(picker.files[0], type);
+        picker.value = '';
+    });
+});
+
+const emojiPanel = document.createElement('div');
+emojiPanel.className = 'emoji-panel';
+emojiPanel.hidden = true;
+'😀 😂 🤣 😊 😍 😘 😎 🤔 😅 😭 😡 🥳 😴 🙄 😱 🤩 👍 👎 👏 🙏 💪 🙌 ❤️ 💔 🔥 🎉 ✨ ⚽ 🌿 🦆 🐬 🥜'
+    .split(' ')
+    .forEach(emoji => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = emoji;
+        button.addEventListener('click', () => {
+            // Insert where the cursor is.
+            postBox.setRangeText(emoji, postBox.selectionStart, postBox.selectionEnd, 'end');
+            postBox.dispatchEvent(new Event('input'));
+            postBox.focus();
+        });
+        emojiPanel.appendChild(button);
+    });
+document.querySelector('.post-bar').appendChild(emojiPanel);
+
+document.querySelector('.emoji').addEventListener('click', e => {
+    e.preventDefault();
+    e.stopPropagation();
+    emojiPanel.hidden = !emojiPanel.hidden;
+});
+emojiPanel.addEventListener('click', e => e.stopPropagation());
+document.addEventListener('click', () => { emojiPanel.hidden = true; });
+
+
+// ---- Poll button ----
+const pollEditor = document.createElement('div');
+pollEditor.className = 'poll-editor';
+pollEditor.hidden = true;
+document.querySelector('.post-upper').after(pollEditor);
+
+function addPollInput() {
+    const input = document.createElement('input');
+    input.type = 'text';
+    input.maxLength = 80;
+    input.placeholder = `Option ${pollEditor.querySelectorAll('input').length + 1}`;
+    pollEditor.querySelector('.poll-inputs').appendChild(input);
+    pollEditor.querySelector('.poll-add').hidden = pollEditor.querySelectorAll('input').length >= 4;
+}
+
+function closePoll() {
+    pollEditor.hidden = true;
+    pollEditor.innerHTML = '';
+    postBox.placeholder = 'Type here ...';
+}
+
+function openPoll() {
+    pollEditor.innerHTML = `
+        <div class="poll-inputs"></div>
+        <button type="button" class="poll-add">+ Add option</button>
+        <button type="button" class="poll-cancel">Remove poll</button>`;
+    pollEditor.querySelector('.poll-add').addEventListener('click', addPollInput);
+    pollEditor.querySelector('.poll-cancel').addEventListener('click', closePoll);
+    addPollInput();
+    addPollInput();
+    pollEditor.hidden = false;
+    postBox.placeholder = 'Ask a question ...';
+    postBox.focus();
+}
+
+document.getElementById('poll').closest('a').addEventListener('click', e => {
+    e.preventDefault();
+    pollEditor.hidden ? openPoll() : closePoll();
+});
+
+function pollChoices() {
+    return [...pollEditor.querySelectorAll('input')].map(i => i.value.trim()).filter(Boolean);
+}
+
+// Returns what is missing, or an empty string if the post can be sent.
+function pollError(content) {
+    if (pollEditor.hidden) return '';
+    if (!content) return 'Write the question of your poll';
+    if (pollChoices().length < 2) return 'A poll needs at least 2 options';
+    return '';
+}
+
+function escapeHTML(value) {
+    const div = document.createElement('div');
+    div.textContent = value;
+    return div.innerHTML;
+}
+
+function pollHTML(poll) {
+    if (!poll) return '';
+    const total = poll.options.reduce((sum, o) => sum + o.votes, 0);
+    const rows = poll.options.map((o, i) => {
+        // Results are shown after you vote.
+        const percent = poll.voted === null ? 0 : Math.round(o.votes / total * 100);
+        return `<button type="button" class="poll-option ${poll.voted === i ? 'chosen' : ''}" data-option="${i}">
+            <span class="poll-bar" style="width:${percent}%"></span>
+            <span class="poll-label">${o.label}</span>
+            <span class="poll-percent">${poll.voted === null ? '' : percent + '%'}</span>
+        </button>`;
+    }).join('');
+    return `<div class="poll">${rows}<small>${total} ${total === 1 ? 'vote' : 'votes'}</small></div>`;
+}
+
+function bindPoll(postEl, post) {
+    postEl.querySelectorAll('.poll-option').forEach(button => {
+        button.addEventListener('click', () => {
+            const choice = Number(button.dataset.option);
+            if (post.poll.voted === choice) return;
+            if (post.poll.voted !== null) post.poll.options[post.poll.voted].votes--;
+            post.poll.options[choice].votes++;
+            post.poll.voted = choice;
+            postEl.querySelector('.poll').outerHTML = pollHTML(post.poll);
+            bindPoll(postEl, post);
+        });
+    });
+}
+
+
+// ---- Genres ----
+let activeGenre = 'All';
+
+// The list next to the Send button. It is filled with the genres from the database.
+const genreSelect = document.createElement('select');
+genreSelect.className = 'genre-select';
+genreSelect.add(new Option('Choose a genre', ''));
+document.getElementById('submit-btn').before(genreSelect);
+
+
 document.getElementById('submit-btn').addEventListener('click', () => {
     const content = postBox.value.trim();
-    if (!content) return;
+    if (pollError(content)) {
+        showNotification(pollError(content));
+        return;
+    }
+    if (!content && !selectedFile) return;
+    if (!genreSelect.value) {
+        showNotification('Choose a genre for your post');
+        return;
+    }
 
     const newPost = {
         id: Date.now(),
         userName: "You",
-        userImg: "assests/image-user.jpeg",
+        userImg: "assests/default-avatar.svg",
         content: content,
+        genre: genreSelect.value,
+        media: selectedFile ? selectedFile.url : null,
+        mediaType: selectedFile ? selectedFile.type : null,
+        poll: pollEditor.hidden ? null : {
+            voted: null,
+            options: pollChoices().map(label => ({ label: escapeHTML(label), votes: 0 }))
+        },
         likes: 0,
         liked: false,
         shares: 0,
@@ -315,7 +374,11 @@ document.getElementById('submit-btn').addEventListener('click', () => {
         comments: []
     };
 
-    allPosts.unshift(newPost);        
+    allPosts.unshift(newPost);
+    clearFile();
+    closePoll();
+    // Make sure the new post is visible.
+    if (activeGenre !== 'All') selectGenre(newPost.genre);
     renderPosts();                    
     postBox.value = '';
     postBox.style.height = 'auto';
@@ -362,9 +425,3 @@ searchInput.addEventListener('input', () => {
 
 
 renderPosts();
-
-const flw=document.getElementById("flw")
-
-flw.addEventListener('click', () => {
-    showNotification("followed successfully !");
-});

@@ -1,0 +1,56 @@
+/* Styles for the new PHP pages only. Colors come from style.css. */
+body { color: white; padding: 30px 15px; }
+.box {
+    max-width: 480px;
+    margin: 0 auto 20px;
+    background: var(--second-bg-color);
+    border-radius: 25px;
+    padding: 25px;
+}
+.brand { display: block; width: 70px; margin: 0 auto 15px; }
+h1, h2 { margin-bottom: 15px; }
+label { display: block; margin-bottom: 12px; color: var(--second-mute); }
+input:not([type=hidden]), textarea {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid var(--mute);
+    background: var(--third-bg-color);
+    color: white;
+    font-size: 1rem;
+}
+input:focus, textarea:focus { outline: none; border-color: var(--main-color); }
+button {
+    background: var(--main-color);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 22px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+button.danger { background: #8b2222; padding: 6px 12px; font-size: .85rem; }
+a { color: #4cc94c; }
+.links { display: flex; justify-content: space-between; margin-top: 15px; }
+.error, .success { padding: 10px; border-radius: 10px; margin-bottom: 15px; }
+.error { background: #5a1f1f; }
+.success { background: #1f4d1f; }
+.avatar { width: 100px; height: 100px; border-radius: 20px; object-fit: cover; }
+.head { display: flex; gap: 15px; align-items: center; margin-bottom: 20px; }
+.item {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    background: var(--third-bg-color);
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+.note { justify-content: flex-start; border-left: 3px solid transparent; }
+.note.unread { border-left-color: var(--main-color); }
+.note img { width: 45px; height: 45px; border-radius: 10px; object-fit: cover; }
+.note .quote, .note small { color: var(--second-mute); }
